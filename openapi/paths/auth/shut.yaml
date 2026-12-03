@@ -1,7 +1,7 @@
 #
 # (c) 2018 OpenTHC, Inc.
-# This file is part of OpenTHC API released under MIT License
-# SPDX-License-Identifier: MIT
+# This file is part of OpenTHC API released under GPL 3.0 License
+# SPDX-License-Identifier: GPL-3.0-only
 #
 # Authentication Information
 #
@@ -15,12 +15,12 @@ get:
   parameters:
     - name: Authorization
       in: header
-      description: JWT provided via Bearer token
+      description: Bearer token
       schema:
         type: string
     - name: openthc
       in: header
-      description: SID provided via cookie
+      description: Session ID provided via cookie
       schema:
         type: string
   responses:
